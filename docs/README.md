@@ -44,8 +44,10 @@ GitHub Pages site for this repo.
   normal runtime airflow profile notes.
 - [MEASUREMENT_GATE.md](MEASUREMENT_GATE.md) — evidence requirements before
   moving cadence, channel, live-write, or control-strategy baselines.
-- [response-evaluation-tuning-plan.md](response-evaluation-tuning-plan.md) —
-  current controller tuning workflow.
+- Historical plans (including `response-evaluation-tuning-plan.md` and
+  `docs/archive/*plan*` / `docs/superpowers/plans/*`) were retired to Git
+  history at `513c0e1`; see DevHome's
+  [Thermals workspace plans](../../../../../DevHome/campaigns/Thermals/PLANS.md#retired-historical-plans).
 
 ## Feature Intake And Verification
 
